@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pr-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>meu site</title>
+
+    <Style>
+
+        
+
+        *{
+            margin: 0px;
+            padding: 0px;  
+            /* border: 1px solid red;  */
+            overflow-y: auto ;
+        }
+        .wrapper{
+            width: 80%;
+            margin:0px auto ;
+            
+        }
+
+        header{
+            /* background-color: aqua; */
+            height: 60px;
+            width: 100%;
+            display: flex;
+            align-items: center;
+        }
+
+        header .wrapper{
+            width: 80%;
+            margin:0px auto ;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header .wrapper .logo{
+            width: 81px;
+            height: 90px;
+            background-color:orange;
+            border-radius: 30%;
+            margin-right: 700px;
+            
+            
+        }
+        
+        
+        a{ 
+            display: flex;
+            color: #FFF;
+            
+            display:contents;
+            
+
+        }
+        
+
+        
+
+        header .wrapper ul{
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            list-style: none;
+        }
+        
+        header .wrapper ul li{
+            color:white;
+            
+        
+        }
+
+        .banner{
+            height: 500px;
+            background-color:orangered;
+        }
+
+        .banner .banner-son{ 
+            display: flex;
+            /* background-color: aqua; */
+            height:440px;
+        }
+
+        .banner .banner-son .wrapper{
+            display: flex;
+            align-items: center;
+        }
+
+        .banner .banner-son .wrapper .banner-texto{
+            color: #FFF;
+            /* line-height: 40px; */
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        
+}
+      .banner .banner-son .wrapper .banner-texto span{
+            font-size: 15pt;
+            background-color: #FFF;
+            width: 60px;
+            padding: 5px 10px;
+            color: black;
+        }
+        
+
+        .banner .banner-son .wrapper .banner-texto h1{
+            font-size:35pt;
+            
+        }
+        .banner .banner-son .wrapper .banner-texto .butons button{
+            background-color: #FFF;
+            border: none;
+            padding: 10px 15px;
+        }
+        
+        
+        .banner .banner-son .wrapper .banner-texto .butons button:first-child{
+            background-color:orange;
+            color:#FFF;
+        }
+                  
+        
+        
+        
+        main .main-son{
+            align-items: center;
+        }
+
+        /* trabalhando com o main  */
+        main .main-son{
+            height: 900px; 
+            display: flex;
+            align-items: center;
+            
+            justify-content: space-between;
+            
+        }
+
+        main .main-son .wrapper{
+           display: flex;
+            align-items: center;
+            
+            
+        }
+    
+
+        main .main-son .wrapper div:first-child{
+            flex-basis: 80%;
+            display: flex;
+            justify-content: flex-end;
+            gap: 80px;
+        }  
+        img{margin: 20PX;
+            margin-top: 60px;
+
+         }   
+            
+            .img-principal{width: 10px;}
+            .estras{
+                min-height: 100vh;
+                padding: 60px;
+                background: #f5f5f5;
+
+            }
+            .box{
+                margin-bottom: 40px;
+
+            }
+            .animate{
+                animation: fadeUp 1.5s ease;
+            }
+            @keyframes fadeUp{
+                from{
+                    opacity: 0;
+                    transform: translateY(50px);
+                }
+            }
+            to{
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+            .coluna-esquerda{
+                display: flex;
+                flex-direction: column;
+            }
+            .coluna-esquerda img{
+                width: 100%;
+                max-width: 400px;
+
+            }
+            
+            
+            
+            
+            
+            
+
+            
+    </Style>
+</head>
+<body>
+    
+   <section class="banner">
+        <header>
+            <div class="wrapper">
+                <div class="logo"></div>
+            
+                <ul >
+                    <li>Home</li>
+                    <li>Galeria</li>
+                    <li>Videos</li>
+                    <li>Info.</li>
+                    
+                </ul>
+            </div>
+        </header>
+        <div class="circle"></div>
+        <div class="banner-son">
+            <div class="wrapper">
+                <div class="banner-texto">
+                    <span>I there</span>
+                    <h1>I am Daniela <br> A beginner programmer</h1>
+                    <p>I am 16 year old, i am angolan, my grande is tenth, i study at Árvore da Felicidade school. <br> My big dream is to be a big computers.</p>
+                        <div class="butons">
+                            <button>See more</button>
+                            <button>Ask the Orcament</button>  
+                            <nav>
+                                <ul>
+                                    <li><a href="#">listy</a></li>
+                                    
+                                </ul>
+                            </nav>  
+                        </div>
+                </div>
+                <div>
+                    <img src="flora.PNG" alt="ssssssssssssssss">
+                </div>
+            </div>
+            
+        </div>
+   </section>
+
+   <main>
+    
+        <div class="main-son">
+            <div class="wrapper">
+                <div>
+                    <img src="flor.jpg" alt="ssssssssssssssss">
+                </div>
+                <div class="main-texto">
+                    <button>See more</button>
+                            <button>Ask </button>
+                            <button>More</button>
+                    
+                    <h1> My story</h1>
+                    
+                    
+                            
+                    <p> Hi my name is Daniela, i am a lover of technology and communication.<br>I wont learn more about this area, because i love my course, i am beginner in this area, i wont to improve my way to learn.</p>
+
+                    <h1>I am important, you are important, we are important.</h1>
+                        <di class="butons">
+                            <main>
+                                
+                            </main>
+                            <section class="extras">
+                                <h2>more content</h2>
+                                <div class="box animate">
+                                    <p>here goes my animation</p>
+                                </div>
+                                <div class="box">
+                                    <img src="florzinha.PNG">
+                                </div>
+                            
+                            </section>
+                            
+                            
+                            
+                        
+                        
+                
+            
+                </div>
+                
+            </div>
+            
+        </div>
+   </main>
+  
+</body>
+</html>
